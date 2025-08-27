@@ -1,0 +1,10 @@
+.\objects\system_stm32f4xx.o: ..\ST\Source\system_stm32f4xx.c
+.\objects\system_stm32f4xx.o: ..\ST\Include\stm32f4xx.h
+.\objects\system_stm32f4xx.o: ..\ST\Include\stm32f407xx.h
+.\objects\system_stm32f4xx.o: ..\CMSIS\Include\core_cm4.h
+.\objects\system_stm32f4xx.o: E:\app\stm32\mdk\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\system_stm32f4xx.o: ..\CMSIS\Include\cmsis_version.h
+.\objects\system_stm32f4xx.o: ..\CMSIS\Include\cmsis_compiler.h
+.\objects\system_stm32f4xx.o: ..\CMSIS\Include\cmsis_armcc.h
+.\objects\system_stm32f4xx.o: ..\CMSIS\Include\mpu_armv7.h
+.\objects\system_stm32f4xx.o: ..\ST\Include\system_stm32f4xx.h
